@@ -1,0 +1,9 @@
+.next
+node_modules
+out
+*.log
+.vercel
+.DS_Store
+
+# TypeScript incremental build info
+*.tsbuildinfo
