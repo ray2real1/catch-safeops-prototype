@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 /**
- * Minimal internal index. Not a marketing page and not a product shell — it
- * only points to the read-only model proof viewer. noindex.
+ * Standalone index for the Catch / SafeOps model-proof prototype. Points to the
+ * read-only model proof viewer. noindex.
  */
 export const metadata: Metadata = {
   robots: { index: false, follow: false }
@@ -13,14 +13,21 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-2xl px-6 py-16 space-y-4">
       <p className="text-[0.7rem] font-mono uppercase tracking-[0.2em] text-sky-300/70">
-        Internal prototype · not for public indexing
+        Standalone prototype · noindex
       </p>
       <h1 className="text-2xl font-bold text-white">
-        Catch / SafeOps — Standalone Prototype
+        Catch / SafeOps — Standalone Model Proof
       </h1>
       <p className="text-sm text-slate-300">
-        Local-only proof of the Object Model v1.2. There is no capture UI, no
-        product shell, and no marketing content here yet.
+        A read-only prototype demonstrating the Catch / SafeOps Object Model
+        v1.2: event-sourced records, replayable state,
+        anonymous-at-the-record-layer handling, local-only export boundaries,
+        and illustrative severity logic.
+      </p>
+      <p className="text-sm text-slate-400">
+        This is a portfolio prototype, not a production safety system. It does
+        not provide emergency dispatch, compliance certification, or validated
+        risk methodology.
       </p>
       <Link
         href="/lab/catch-model-viewer"

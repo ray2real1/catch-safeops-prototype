@@ -204,7 +204,7 @@ export default function CatchModelViewer() {
     >
       <header className="space-y-2">
         <p className="text-[0.7rem] font-mono uppercase tracking-[0.2em] text-sky-300/70">
-          Internal lab · not linked from navigation
+          Standalone model proof · noindex
         </p>
         <h1 className="text-2xl sm:text-3xl font-bold text-white">
           Catch / SafeOps — Model Proof Viewer
@@ -238,9 +238,9 @@ export default function CatchModelViewer() {
           ))}
         </ul>
         <Note>
-          Temporary lab route. Catch/SafeOps is intended to be extracted into a
-          dedicated <code>catch-safeops-prototype</code> repo before any public
-          portfolio URL or case-study copy references the repo path.
+          Standalone noindex prototype. This viewer demonstrates the Catch /
+          SafeOps Object Model v1.2 in a read-only form. It proves core model
+          boundaries without presenting itself as a production safety system.
         </Note>
       </Section>
 
@@ -550,8 +550,8 @@ export default function CatchModelViewer() {
       </Section>
 
       <footer className="pt-2 text-[0.72rem] text-slate-500">
-        Read-only model proof · Catch / SafeOps Object Model v1.2 · temporary
-        lab route, see tracking issue #4.
+        Read-only model proof · Catch / SafeOps Object Model v1.2 · standalone
+        noindex prototype.
       </footer>
     </main>
   );
